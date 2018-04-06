@@ -21,9 +21,9 @@ Je bent nu verbonden met de RPi
 ## Bestanden versturen en ontvangen
 ### Van laptop naar RPi
 
-`scp /path/to/file pi@<ip_adres>/path/to/file`
+`scp /path/to/file pi@<ip_adres>:/path/to/file`
 
 ### Van RPi naar pc
 
-`scp pi@<ip_adres>/path/to/file /path/to/file`
+`scp pi@<ip_adres>:/path/to/file /path/to/file`
 
